@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meme generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>MEME GENERATOR</h1>
+  <div class="container">
+    <!-- édition -->
+    <div class="controls">
+      <textarea id="topText" placeholder="Texte at the top "></textarea>
+      <textarea id="bottomText" placeholder="Text at the bottom"></textarea>
+
+      <label>🎨 Color:
+        <input type="color" id="textColor" value="#ffffff" />
+      </label>
+
+      <label>🖋️ Font :
+        <select id="fontSelect">
+          <option value="Impact">Impact</option>
+          <option value="Arial">Arial</option>
+          <option value="Comic Sans MS">Comic Sans MS</option>
+          <option value="Courier New">Courier New</option>
+          <option value="Tahoma">Tahoma</option>
+        </select>
+      </label>
+    </div>
+
+    <!-- central part : meme -->
+    <div class="canvas-area">
+      <input type="file" id="imageInput" accept="image/*" />
+      <canvas id="memeCanvas" width="500" height="500"></canvas>
+      <button id="downloadBtn">💾 Download</button>
+    </div>
+
+    <!-- right part : galery -->
+    <div class="gallery">
+      <h2>🖼️ Gallery</h2>
+      <div id="galleryImages"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

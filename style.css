@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #dfbaba;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.controls {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #fff;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.controls textarea {
+  width: 100%;
+  resize: vertical;
+  font-family: Impact, Arial, sans-serif;
+  font-size: 16px;
+  text-transform: uppercase;
+  padding: 5px;
+}
+
+.canvas-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+canvas {
+  border: 5px solid #0c0c0c;
+  max-width: 100%;
+  cursor: grab;
+}
+
+.gallery {
+  width: 250px;
+  text-align: left;
+}
+
+#galleryImages {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#galleryImages img {
+  width: 100%;
+  border: 2px solid #0c0c0c;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#galleryImages img:hover {
+  transform: scale(1.03);
+  border-color: red;
+}
